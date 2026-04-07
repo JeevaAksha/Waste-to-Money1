@@ -1,0 +1,5 @@
+{
+  "name": "Waste to Money",
+  "description": "A buyer-seller bidding platform for waste products with location-based features, reward systems, and secure bidding logic.",
+  "requestFramePermissions": ["geolocation"]
+}
